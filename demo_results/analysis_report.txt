@@ -1,0 +1,33 @@
+Voice Analysis Report
+==================================================
+
+File 1:
+  Duration: 5.64 seconds
+  Average Amplitude: 0.0570
+  Transcription: OR SKUNK SAT ON A STUMP AND TUNK THE STUMP STUMP
+
+File 2:
+  Duration: 6.25 seconds
+  Average Amplitude: 0.0629
+  Transcription: HOW MUCH WOOD WOUD A WOOD JUCK JCK IF A WOOD JUCK COULD JUCK WOULD
+
+File 3:
+  Duration: 3.53 seconds
+  Average Amplitude: 0.1152
+  Transcription: I SAW SUTIE SITTING IN A SHOE SHINE SHOP
+
+File 4:
+  Duration: 3.69 seconds
+  Average Amplitude: 0.1234
+  Transcription: T GS WITH EASE
+
+File 5:
+  Duration: 7.17 seconds
+  Average Amplitude: 0.1318
+  Transcription: NOUR AND YOUR ON NURDOR YOUR ON NORLY YOURE YOUR
+
+
+Generated Demos:
+  - demo_morph.wav: Blend of first two samples
+  - demo_concatenated.wav: All samples combined
+  - demo_speed_*.wav: Speed variations

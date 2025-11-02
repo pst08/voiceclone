@@ -1,0 +1,25 @@
+/content/TTS-TT2/wavs/1.wav|A skunk sat on a stump and thunk the stump stunk.
+/content/TTS-TT2/wavs/2.wav|How much wood would a woodchuck chuck if a woodchuck could chuck wood.
+/content/TTS-TT2/wavs/3.wav|I saw Susie sitting in a shoeshine shop.
+/content/TTS-TT2/wavs/4.wav|She sees cheese with ease.
+/content/TTS-TT2/wavs/5.wav|Near an ear a nearer ear a nearly eerie ear.
+/content/TTS-TT2/wavs/6.wav|The rain in Spain falls mainly on the plain.
+/content/TTS-TT2/wavs/7.wav|The two-toed tree toad tried to tread where the three toed tree toad trod.
+/content/TTS-TT2/wavs/8.wav|The seething sea ceaseth and thus the seething sea sufficed us.
+/content/TTS-TT2/wavs/9.wav|Nine nimble noblemen nibbled on their neighbors knuckles.
+/content/TTS-TT2/wavs/10.wav|Unique New York New York's unique you know you need unique New York.
+/content/TTS-TT2/wavs/11.wav|She sells seashells by the seashore.
+/content/TTS-TT2/wavs/12.wav|Can you can a can as a canner can can a can.
+/content/TTS-TT2/wavs/13.wav|I have got a date at a quarter to eight I will see you at the date so dont be late.
+/content/TTS-TT2/wavs/14.wav|A big black bear sat on a big black rug.
+/content/TTS-TT2/wavs/15.wav|Six sleek swans swam swiftly southwards.
+/content/TTS-TT2/wavs/16.wav|A tutor who tooted a flute tried to tutor two tooters to toot.
+/content/TTS-TT2/wavs/17.wav|She stood on the balcony inexplicably mimicking him hiccupping and amicably welcoming him home.
+/content/TTS-TT2/wavs/18.wav|How can a clam cram in a clean cream can.
+/content/TTS-TT2/wavs/19.wav|Fuzzy buzzy was a bear, Fuzzy Wuzzy had no hair.
+/content/TTS-TT2/wavs/20.wav|The sun shone having no alternative on the nothing new.
+/content/TTS-TT2/wavs/21.wav|SIX SLIPPERY SNEELS SLID SLOWLY SEAWARD
+/content/TTS-TT2/wavs/22.wav|A proper copper coffee pot makes perfect coffee.
+/content/TTS-TT2/wavs/23.wav|The big blue bug bit the bold bald bear.
+/content/TTS-TT2/wavs/24.wav|Peter Piper picked on a peck of pickled peppers.
+/content/TTS-TT2/wavs/25.wav|The quick brown fox jumps over the lazy dog.

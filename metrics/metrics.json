@@ -1,0 +1,12 @@
+{
+    "total_time": 5.043287754058838,
+    "avg_time_per_file": 1.0086575508117677,
+    "files_processed": 5,
+    "avg_snr": 26.67933349609375,
+    "avg_mos": 5.0,
+    "avg_energy": 0.003445058222860098,
+    "avg_dynamic_range": 0.605194091796875,
+    "spectral_similarity": 0.9162786602973938,
+    "pitch_similarity": 0.7568452954292297,
+    "overall_score": 0.8365619778633118
+}

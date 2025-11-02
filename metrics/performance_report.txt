@@ -1,0 +1,30 @@
+======================================================================
+VOICE CLONING SYSTEM - PERFORMANCE METRICS REPORT
+======================================================================
+
+📊 SYSTEM PERFORMANCE
+----------------------------------------------------------------------
+Total Processing Time: 5.04 seconds
+Average Processing per File: 1.01 seconds
+Files Processed: 5
+
+🎵 AUDIO QUALITY METRICS
+----------------------------------------------------------------------
+Average SNR (Signal-to-Noise Ratio): 26.68 dB
+Average MOS (Mean Opinion Score): 5.00 / 5.0
+Average Dynamic Range: 0.6052
+Average Energy: 0.003445
+
+🎤 VOICE SIMILARITY METRICS
+----------------------------------------------------------------------
+Spectral Similarity: 91.63%
+Pitch Similarity: 75.68%
+Overall Voice Match Score: 83.66%
+
+✅ QUALITY ASSESSMENT
+----------------------------------------------------------------------
+Status: EXCELLENT - High quality speech synthesis
+
+======================================================================
+Report generated: 2025-11-03 01:22:48
+======================================================================
